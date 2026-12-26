@@ -8,7 +8,7 @@
 
 <p align="center">
   <a href="mailto:aravindapg06@gmail.com?subject=Project%20enquiry"><b>Discuss a project</b></a> &nbsp;·&nbsp;
-  <a href="https://aravind-govindhasamy.github.io/case-studies/">Case studies</a> &nbsp;·&nbsp;
+  <a href="https://aravind-govindhasamy.github.io/case-studies/?utm_source=github&amp;utm_medium=social&amp;utm_campaign=profile">Case studies</a> &nbsp;·&nbsp;
   <a href="https://aravind-govindhasamy.github.io/?utm_source=github&amp;utm_medium=social&amp;utm_campaign=profile">Portfolio</a> &nbsp;·&nbsp;
   <a href="https://aravind-govindhasamy.github.io/resume.pdf">Resume</a> &nbsp;·&nbsp;
   <a href="https://www.linkedin.com/in/aravind-govindhasamy">LinkedIn</a>
@@ -34,36 +34,36 @@
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://aravind-govindhasamy.github.io/case-studies/circuit-digest-cloud/"><img src="https://aravind-govindhasamy.github.io/projects/circuit-digest-cloud.webp" alt="Circuit Digest Cloud case study"></a>
+      <a href="https://aravind-govindhasamy.github.io/case-studies/circuit-digest-cloud/?utm_source=github&amp;utm_medium=social&amp;utm_campaign=profile"><img src="https://aravind-govindhasamy.github.io/projects/circuit-digest-cloud.webp" alt="Circuit Digest Cloud case study"></a>
       <br><b>Circuit Digest Cloud</b><br>
       A live IoT platform for makers, built at Semicon Media, where I'm the main developer.
     </td>
     <td width="50%" valign="top">
-      <a href="https://aravind-govindhasamy.github.io/case-studies/jewellery-rfid-suite/"><img src="https://aravind-govindhasamy.github.io/projects/jewellery-rfid.webp" alt="Jewellery RFID suite case study"></a>
+      <a href="https://aravind-govindhasamy.github.io/case-studies/jewellery-rfid-suite/?utm_source=github&amp;utm_medium=social&amp;utm_campaign=profile"><img src="https://aravind-govindhasamy.github.io/projects/jewellery-rfid.webp" alt="Jewellery RFID suite case study"></a>
       <br><b>Jewellery RFID suite</b><br>
       Freelance client work: counting, anti-theft alerts and branch transfers on Windows.
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://aravind-govindhasamy.github.io/case-studies/bude-suite/"><img src="https://aravind-govindhasamy.github.io/projects/bude-suite.webp" alt="Bude Suite case study"></a>
+      <a href="https://aravind-govindhasamy.github.io/case-studies/bude-suite/?utm_source=github&amp;utm_medium=social&amp;utm_campaign=profile"><img src="https://aravind-govindhasamy.github.io/projects/bude-suite.webp" alt="Bude Suite case study"></a>
       <br><b>Bude Suite</b><br>
-      Four offline-first ERPNext apps, with <a href="https://demo-stock.budeglobal.in/">a live demo</a> and <a href="https://github.com/BUDEGlobalEnterprise/bude-suite">backend source</a>.
+      Four offline-first ERPNext apps, with <a href="https://demo-stock.budeglobal.in/?utm_source=github&amp;utm_medium=social&amp;utm_campaign=profile">a live demo</a> and <a href="https://github.com/BUDEGlobalEnterprise/bude-suite">backend source</a>.
     </td>
     <td width="50%" valign="top">
-      <a href="https://aravind-govindhasamy.github.io/case-studies/psgr-kcw/"><img src="https://aravind-govindhasamy.github.io/projects/glpi-asset-tracking.webp" alt="College IT asset tracking case study"></a>
+      <a href="https://aravind-govindhasamy.github.io/case-studies/psgr-kcw/?utm_source=github&amp;utm_medium=social&amp;utm_campaign=profile"><img src="https://aravind-govindhasamy.github.io/projects/glpi-asset-tracking.webp" alt="College IT asset tracking case study"></a>
       <br><b>College asset tracking and RFID gate</b><br>
       IT inventory across 1,800+ machines, plus an RFID gate pilot.
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://starter.budeglobal.in/"><img src="https://aravind-govindhasamy.github.io/projects/fastapi-supabase-starter.webp" alt="FastAPI Supabase Starter website"></a>
+      <a href="https://starter.budeglobal.in/?utm_source=github&amp;utm_medium=social&amp;utm_campaign=profile"><img src="https://aravind-govindhasamy.github.io/projects/fastapi-supabase-starter.webp" alt="FastAPI Supabase Starter website"></a>
       <br><b>FastAPI Supabase Starter</b><br>
       A commercial SaaS starter kit with database-level security, payments and an MCP server.
     </td>
     <td width="50%" valign="top">
-      <a href="https://aravind-govindhasamy.github.io/case-studies/bude-made/"><img src="https://aravind-govindhasamy.github.io/projects/bude-made-marketplace.webp" alt="BUDE MADE marketplace case study"></a>
+      <a href="https://aravind-govindhasamy.github.io/case-studies/bude-made/?utm_source=github&amp;utm_medium=social&amp;utm_campaign=profile"><img src="https://aravind-govindhasamy.github.io/projects/bude-made-marketplace.webp" alt="BUDE MADE marketplace case study"></a>
       <br><b>BUDE MADE</b><br>
       A pre-launch marketplace for local makers, with a seller studio and custom quotes.
     </td>
@@ -80,7 +80,7 @@ Bude Suite is a set of four mobile apps for Frappe and ERPNext (Inventory, HR, S
 
 Join the group to get setup help, report bugs, suggest features and hear about new releases. Please don't share passwords, API keys or customer data there, and no spam.
 
-**[Join on WhatsApp](https://chat.whatsapp.com/KzGshLXYeaM9elVDAH1GaO)** · [Code and downloads](https://github.com/BUDEGlobalEnterprise/bude-suite) · [Docs](https://www.budeglobal.in/docs)
+**[Join on WhatsApp](https://chat.whatsapp.com/KzGshLXYeaM9elVDAH1GaO)** · [Code and downloads](https://github.com/BUDEGlobalEnterprise/bude-suite) · [Docs](https://www.budeglobal.in/docs?utm_source=github&amp;utm_medium=social&amp;utm_campaign=profile)
 
 ## Tools
 
