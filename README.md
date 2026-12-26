@@ -1,36 +1,83 @@
-# Aravind Govindhasamy
+<a href="https://aravind-govindhasamy.github.io/"><img src="assets/banner.png" alt="Aravind Govindhasamy. I connect real hardware to working software: RFID, GPS and IoT, from reader to dashboard." width="100%"></a>
 
-**Full Stack Developer | IoT & RFID Systems** · Coimbatore, India
+<h3 align="center">Have readers, trackers or devices that need to work with your business software?</h3>
 
-I connect real hardware to working software: RFID readers, GPS trackers and kiosks, and the APIs, dashboards and apps behind them.
+<p align="center">
+  I build the whole path: device integration, backend, dashboard and mobile app.
+</p>
 
-[Portfolio](https://aravind-govindhasamy.github.io/) · [Case studies](https://aravind-govindhasamy.github.io/case-studies/) · [Resume](https://aravind-govindhasamy.github.io/resume.pdf) · [LinkedIn](https://www.linkedin.com/in/aravind-govindhasamy) · [Email](mailto:aravindapg06@gmail.com)
+<p align="center">
+  <a href="mailto:aravindapg06@gmail.com?subject=Project%20enquiry"><b>Discuss a project</b></a> &nbsp;·&nbsp;
+  <a href="https://aravind-govindhasamy.github.io/case-studies/">Case studies</a> &nbsp;·&nbsp;
+  <a href="https://aravind-govindhasamy.github.io/">Portfolio</a> &nbsp;·&nbsp;
+  <a href="https://aravind-govindhasamy.github.io/resume.pdf">Resume</a> &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/aravind-govindhasamy">LinkedIn</a>
+</p>
 
-## Now
+<table align="center">
+  <tr>
+    <td align="center" width="33%"><h3>4 years</h3>building RFID, IoT and business software</td>
+    <td align="center" width="33%"><h3>20+</h3>university sites deployed and supported</td>
+    <td align="center" width="33%"><h3>1,800+</h3>computers brought into one live inventory</td>
+  </tr>
+</table>
 
-- Main developer of [Circuit Digest Cloud](https://www.circuitdigest.cloud/) at Semicon Media, a free IoT platform for makers
-- Building open-source business tools at [BUDE Global](https://www.budeglobal.in/), self-hosted on a single Dell PowerEdge T40
-- Part-time PhD on RFID-enabled systems at PSG College of Arts & Science
+## What I can build for you
+
+- **RFID tracking for stock, assets or people.** Reader selection, tag filtering, handheld and desktop apps, and the link to your existing system.
+- **IoT platforms and GPS tracking.** Devices reporting over MQTT, live maps, geofences, and alerts by email, SMS or WhatsApp.
+- **ERPNext and offline mobile apps.** Field apps that keep working without signal and sync to standard ERPNext records.
+- **SaaS backends.** FastAPI and PostgreSQL with secure multi-user access, payments and AI assistants.
 
 ## Selected work
 
-| Project | What it does | Built with |
-| --- | --- | --- |
-| **[Circuit Digest Cloud](https://aravind-govindhasamy.github.io/case-studies/circuit-digest-cloud/)** | Devices report over MQTT; the platform turns that into dashboards, GPS maps with geofences, and alerts by email, SMS or WhatsApp | FastAPI, PostgreSQL, React |
-| **[Bude Suite](https://aravind-govindhasamy.github.io/case-studies/bude-suite/)** ([source](https://github.com/BUDEGlobalEnterprise/bude-suite)) | Four offline-first ERPNext apps: inventory, HR, sales and helpdesk. Work is saved on the phone and syncs when the signal returns | Flutter, Frappe, Python |
-| **[RFID campus gate](https://aravind-govindhasamy.github.io/case-studies/psgr-kcw/)** | A pilot that records students as they walk through, without tapping a card, on a campus where about 10,000 pass each day | C#, UHF RFID, SQL Server |
-| **[Neuro-Chain](https://invent.budeglobal.in/)** ([source](https://github.com/BUDEGlobalEnterprise/bude-global-neuro-chain-react)) | An explorable map of 715 inventions and how they depend on each other, with webcam hand-gesture controls | React, Canvas 2D, MediaPipe |
-| **[Homestead](https://github.com/aravind-govindhasamy/homestead)** | An editable 3D dream home in the browser, with terrain sculpting and modular building | Three.js, JavaScript |
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://aravind-govindhasamy.github.io/case-studies/circuit-digest-cloud/"><img src="https://aravind-govindhasamy.github.io/projects/circuit-digest-cloud.webp" alt="Circuit Digest Cloud case study"></a>
+      <br><b>Circuit Digest Cloud</b><br>
+      A live IoT platform for makers, built at Semicon Media, where I'm the main developer.
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://aravind-govindhasamy.github.io/case-studies/jewellery-rfid-suite/"><img src="https://aravind-govindhasamy.github.io/projects/jewellery-rfid.webp" alt="Jewellery RFID suite case study"></a>
+      <br><b>Jewellery RFID suite</b><br>
+      Freelance client work: counting, anti-theft alerts and branch transfers on Windows.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://aravind-govindhasamy.github.io/case-studies/bude-suite/"><img src="https://aravind-govindhasamy.github.io/projects/bude-suite.webp" alt="Bude Suite case study"></a>
+      <br><b>Bude Suite</b><br>
+      Four offline-first ERPNext apps, with <a href="https://demo-stock.budeglobal.in/">a live demo</a> and <a href="https://github.com/BUDEGlobalEnterprise/bude-suite">backend source</a>.
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://aravind-govindhasamy.github.io/case-studies/psgr-kcw/"><img src="https://aravind-govindhasamy.github.io/projects/glpi-asset-tracking.webp" alt="College IT asset tracking case study"></a>
+      <br><b>College asset tracking and RFID gate</b><br>
+      IT inventory across 1,800+ machines, plus an RFID gate pilot.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://starter.budeglobal.in/"><img src="https://aravind-govindhasamy.github.io/projects/fastapi-supabase-starter.webp" alt="FastAPI Supabase Starter website"></a>
+      <br><b>FastAPI Supabase Starter</b><br>
+      A commercial SaaS starter kit with database-level security, payments and an MCP server.
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://aravind-govindhasamy.github.io/case-studies/bude-made/"><img src="https://aravind-govindhasamy.github.io/projects/bude-made-marketplace.webp" alt="BUDE MADE marketplace case study"></a>
+      <br><b>BUDE MADE</b><br>
+      A pre-launch marketplace for local makers, with a seller studio and custom quotes.
+    </td>
+  </tr>
+</table>
 
-## Tools I use
+## Tools
 
-- **IoT and hardware:** MQTT, UHF and HF RFID, SIP2, GPS and geofencing, ESP32
-- **Backend:** Python, FastAPI, C# / .NET, Node.js
-- **Frontend and mobile:** React, Next.js, TypeScript, Flutter
-- **Data and systems:** PostgreSQL, SQL Server, MySQL, ERPNext / Frappe, Docker, Linux
+**Hardware:** MQTT · UHF and HF RFID · SIP2 · GPS · ESP32<br>
+**Software:** Python · FastAPI · C# / .NET · Node.js · React · Next.js · TypeScript · Flutter<br>
+**Data and systems:** PostgreSQL · SQL Server · MySQL · ERPNext / Frappe · Docker · Linux
 
-## From the blog
+I'm also a part-time PhD scholar at PSG College of Arts & Science, researching RFID-enabled systems.
 
-- [A Starter Worth Paying For: FastAPI, Supabase and Ayudha Pooja](https://aravind-govindhasamy.github.io/blog/fastapi-starter-worth-paying-for/)
-- [The Research Gap: Easier to Say Than to Find](https://aravind-govindhasamy.github.io/blog/finding-the-research-gap/)
-- [Beecher's Hope, Tamil Nadu Edition: A House Drawn in Code](https://aravind-govindhasamy.github.io/blog/beechers-hope-in-tamil-nadu/)
+## Start a project
+
+Email [aravindapg06@gmail.com](mailto:aravindapg06@gmail.com?subject=Project%20enquiry) with the hardware you have, the software it should connect to, and what you want to happen between them.
