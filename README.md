@@ -11,7 +11,8 @@
   <a href="https://aravind-govindhasamy.github.io/case-studies/?utm_source=github&amp;utm_medium=social&amp;utm_campaign=profile">Case studies</a> &nbsp;·&nbsp;
   <a href="https://aravind-govindhasamy.github.io/?utm_source=github&amp;utm_medium=social&amp;utm_campaign=profile">Portfolio</a> &nbsp;·&nbsp;
   <a href="https://aravind-govindhasamy.github.io/resume.pdf">Resume</a> &nbsp;·&nbsp;
-  <a href="https://www.linkedin.com/in/aravind-govindhasamy">LinkedIn</a>
+  <a href="https://www.linkedin.com/in/aravind-govindhasamy">LinkedIn</a> &nbsp;·&nbsp;
+  <a href="https://chat.whatsapp.com/KzGshLXYeaM9elVDAH1GaO">WhatsApp community</a>
 </p>
 
 <table align="center">
