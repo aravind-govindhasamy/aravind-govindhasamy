@@ -1,57 +1,36 @@
-<h1 align="center">Hi, I'm Aravind Govindhasamy 👋</h1>
-<h3 align="center">Backend & IoT Platform Engineer — FastAPI · MQTT · RFID Hardware Integration</h3>
+# Aravind Govindhasamy
 
-<p align="center">
-  I build backend systems that talk to real hardware — IoT device fleets, RFID readers, GPS trackers — and ship them to production.
-</p>
+**Full Stack Developer | IoT & RFID Systems** · Coimbatore, India
 
-<p align="center">
-  📍 Coimbatore, India &nbsp;|&nbsp;
-  <a href="https://aravind-govindhasamy.github.io/">Portfolio</a> &nbsp;|&nbsp;
-  <a href="mailto:aravindapg06@gmail.com">Email</a>
-</p>
+I connect real hardware to working software: RFID readers, GPS trackers and kiosks, and the APIs, dashboards and apps behind them.
 
-<h3 align="center">Connect</h3>
-<p align="center">
-  <a href="https://linkedin.com/in/aravind-govindhasamy-064486280" target="_blank"><img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="LinkedIn" height="30" width="40" /></a>
-  <a href="https://twitter.com/aravindapg06" target="_blank"><img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="Twitter" height="30" width="40" /></a>
-</p>
+[Portfolio](https://aravind-govindhasamy.github.io/) · [Case studies](https://aravind-govindhasamy.github.io/case-studies/) · [Resume](https://aravind-govindhasamy.github.io/resume.pdf) · [LinkedIn](https://www.linkedin.com/in/aravind-govindhasamy) · [Email](mailto:aravindapg06@gmail.com)
 
----
+## Now
 
-### 🔧 What I'm working on
-Currently building cloud IoT platform infrastructure at **Semicon Media** — real-time device monitoring over MQTT, GPS geofencing, computer-vision integrations, and cellular connectivity management for IoT hardware fleets.
+- Main developer of [Circuit Digest Cloud](https://www.circuitdigest.cloud/) at Semicon Media, a free IoT platform for makers
+- Building open-source business tools at [BUDE Global](https://www.budeglobal.in/), self-hosted on a single Dell PowerEdge T40
+- Part-time PhD on RFID-enabled systems at PSG College of Arts & Science
 
-### 🏗️ Featured work
-- **[Circuit Digest Cloud](https://circuitdigest.cloud)** — production IoT platform for real-time device communication, monitoring, and alerting (FastAPI, MQTT, Supabase, React)
-- **RFID Gate & Asset Tracking Systems** — access control and IT asset tracking in active production use across 5,000+ users and 1,800+ tracked assets
-- **[Bude Global Neuro-Chain](https://invent.budeglobal.in)** — interactive graph visualization of the history of human innovation
+## Selected work
 
-### 🧰 Languages & Tools
+| Project | What it does | Built with |
+| --- | --- | --- |
+| **[Circuit Digest Cloud](https://aravind-govindhasamy.github.io/case-studies/circuit-digest-cloud/)** | Devices report over MQTT; the platform turns that into dashboards, GPS maps with geofences, and alerts by email, SMS or WhatsApp | FastAPI, PostgreSQL, React |
+| **[Bude Suite](https://aravind-govindhasamy.github.io/case-studies/bude-suite/)** ([source](https://github.com/BUDEGlobalEnterprise/bude-suite)) | Four offline-first ERPNext apps: inventory, HR, sales and helpdesk. Work is saved on the phone and syncs when the signal returns | Flutter, Frappe, Python |
+| **[RFID campus gate](https://aravind-govindhasamy.github.io/case-studies/psgr-kcw/)** | A pilot that records students as they walk through, without tapping a card, on a campus where about 10,000 pass each day | C#, UHF RFID, SQL Server |
+| **[Neuro-Chain](https://invent.budeglobal.in/)** ([source](https://github.com/BUDEGlobalEnterprise/bude-global-neuro-chain-react)) | An explorable map of 715 inventions and how they depend on each other, with webcam hand-gesture controls | React, Canvas 2D, MediaPipe |
+| **[Homestead](https://github.com/aravind-govindhasamy/homestead)** | An editable 3D dream home in the browser, with terrain sculpting and modular building | Three.js, JavaScript |
 
-<p align="left">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/fastapi/fastapi-original.svg" alt="fastapi" width="40" height="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" alt="csharp" width="40" height="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/dot-net/dot-net-original-wordmark.svg" alt="dotnet" width="40" height="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original-wordmark.svg" alt="git" width="40" height="40"/>
-</p>
+## Tools I use
 
-**IoT / Hardware:** MQTT · RFID (HF/UHF/QR) · GPS & Geofencing · ESP32 · Raspberry Pi
-**ERP:** ERPNext/Frappe · GLPI
+- **IoT and hardware:** MQTT, UHF and HF RFID, SIP2, GPS and geofencing, ESP32
+- **Backend:** Python, FastAPI, C# / .NET, Node.js
+- **Frontend and mobile:** React, Next.js, TypeScript, Flutter
+- **Data and systems:** PostgreSQL, SQL Server, MySQL, ERPNext / Frappe, Docker, Linux
 
----
+## From the blog
 
-
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=aravind-govindhasamy&theme=react" alt="GitHub streak" />
-</p>
-
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer" />
-</p>
+- [A Starter Worth Paying For: FastAPI, Supabase and Ayudha Pooja](https://aravind-govindhasamy.github.io/blog/fastapi-starter-worth-paying-for/)
+- [The Research Gap: Easier to Say Than to Find](https://aravind-govindhasamy.github.io/blog/finding-the-research-gap/)
+- [Beecher's Hope, Tamil Nadu Edition: A House Drawn in Code](https://aravind-govindhasamy.github.io/blog/beechers-hope-in-tamil-nadu/)
