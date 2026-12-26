@@ -1,4 +1,4 @@
-<a href="https://aravind-govindhasamy.github.io/"><img src="assets/banner.png" alt="Aravind Govindhasamy. I connect real hardware to working software: RFID, GPS and IoT, from reader to dashboard." width="100%"></a>
+<a href="https://aravind-govindhasamy.github.io/?utm_source=github&amp;utm_medium=social&amp;utm_campaign=profile"><img src="assets/banner.png" alt="Aravind Govindhasamy. I connect real hardware to working software: RFID, GPS and IoT, from reader to dashboard." width="100%"></a>
 
 <h3 align="center">Have readers, trackers or devices that need to work with your business software?</h3>
 
@@ -9,7 +9,7 @@
 <p align="center">
   <a href="mailto:aravindapg06@gmail.com?subject=Project%20enquiry"><b>Discuss a project</b></a> &nbsp;·&nbsp;
   <a href="https://aravind-govindhasamy.github.io/case-studies/">Case studies</a> &nbsp;·&nbsp;
-  <a href="https://aravind-govindhasamy.github.io/">Portfolio</a> &nbsp;·&nbsp;
+  <a href="https://aravind-govindhasamy.github.io/?utm_source=github&amp;utm_medium=social&amp;utm_campaign=profile">Portfolio</a> &nbsp;·&nbsp;
   <a href="https://aravind-govindhasamy.github.io/resume.pdf">Resume</a> &nbsp;·&nbsp;
   <a href="https://www.linkedin.com/in/aravind-govindhasamy">LinkedIn</a>
 </p>
@@ -69,6 +69,18 @@
     </td>
   </tr>
 </table>
+
+## Join the Bude Suite community
+
+Bude Suite is a set of four mobile apps for Frappe and ERPNext (Inventory, HR, Sales and Helpdesk), connected through a Frappe backend app, `bude_api`.
+
+- **Backend:** open source under GPL-3.0
+- **Mobile apps:** free Android and web builds on [GitHub Releases](https://github.com/BUDEGlobalEnterprise/bude-suite/releases/latest). The app source is not public, and the iOS build is unsigned (sideload only).
+- **Status:** under development, for ERPNext / Frappe v15 and v16
+
+Join the group to get setup help, report bugs, suggest features and hear about new releases. Please don't share passwords, API keys or customer data there, and no spam.
+
+**[Join on WhatsApp](https://chat.whatsapp.com/KzGshLXYeaM9elVDAH1GaO)** · [Code and downloads](https://github.com/BUDEGlobalEnterprise/bude-suite) · [Docs](https://www.budeglobal.in/docs)
 
 ## Tools
 
