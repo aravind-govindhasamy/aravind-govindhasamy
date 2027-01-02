@@ -49,7 +49,7 @@
     <td width="50%" valign="top">
       <a href="https://aravind-govindhasamy.github.io/case-studies/bude-suite/?utm_source=github&amp;utm_medium=social&amp;utm_campaign=profile"><img src="https://aravind-govindhasamy.github.io/projects/bude-suite.webp" alt="Bude Suite case study"></a>
       <br><b>Bude Suite</b><br>
-      Four offline-first ERPNext apps, with <a href="https://demo-stock.budeglobal.in/?utm_source=github&amp;utm_medium=social&amp;utm_campaign=profile">a live demo</a> and <a href="https://github.com/BUDEGlobalEnterprise/bude-suite">backend source</a>.
+      Four offline-first ERPNext apps, with <a href="https://demo-stock.budeglobal.in/?utm_source=github&amp;utm_medium=social&amp;utm_campaign=profile">a live demo</a> and <a href="https://github.com/budeglobal/bude-suite">backend source</a>.
     </td>
     <td width="50%" valign="top">
       <a href="https://aravind-govindhasamy.github.io/case-studies/psgr-kcw/?utm_source=github&amp;utm_medium=social&amp;utm_campaign=profile"><img src="https://aravind-govindhasamy.github.io/projects/glpi-asset-tracking.webp" alt="College IT asset tracking case study"></a>
@@ -76,12 +76,12 @@
 Bude Suite is a set of four mobile apps for Frappe and ERPNext (Inventory, HR, Sales and Helpdesk), connected through a Frappe backend app, `bude_api`.
 
 - **Backend:** open source under GPL-3.0
-- **Mobile apps:** free Android and web builds on [GitHub Releases](https://github.com/BUDEGlobalEnterprise/bude-suite/releases/latest). The app source is not public, and the iOS build is unsigned (sideload only).
+- **Mobile apps:** free Android and web builds on [GitHub Releases](https://github.com/budeglobal/bude-suite/releases/latest). The app source is not public, and the iOS build is unsigned (sideload only).
 - **Status:** under development, for ERPNext / Frappe v15 and v16
 
 Join the group to get setup help, report bugs, suggest features and hear about new releases. Please don't share passwords, API keys or customer data there, and no spam.
 
-**[Join on WhatsApp](https://chat.whatsapp.com/KzGshLXYeaM9elVDAH1GaO)** · [Code and downloads](https://github.com/BUDEGlobalEnterprise/bude-suite) · [Docs](https://www.budeglobal.in/docs?utm_source=github&amp;utm_medium=social&amp;utm_campaign=profile)
+**[Join on WhatsApp](https://chat.whatsapp.com/KzGshLXYeaM9elVDAH1GaO)** · [Code and downloads](https://github.com/budeglobal/bude-suite) · [Docs](https://www.budeglobal.in/docs?utm_source=github&amp;utm_medium=social&amp;utm_campaign=profile)
 
 ## Tools
 
